@@ -1,6 +1,6 @@
 [project]
 name = "nordicmicroalgae-backend"
-version = "2.4.0"
+version = "2.4.1"
 description = "Nordic Microalgae"
 authors = [
 ]

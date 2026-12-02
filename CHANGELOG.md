@@ -1,3 +1,7 @@
+## 2.4.1 (December 2, 2026)
+
+- Security patch from dependabot.
+
 ## 2.4.0 (October 15, 2026)
 
 - Update Python version to 3.14.
